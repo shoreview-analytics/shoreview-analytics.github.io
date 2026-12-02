@@ -1,5 +1,5 @@
 title: Shoreview Sports Analytics
-description: Notes, research and updates from Shoreview Sports Analytics.
+description: Precision analytics for peak performance — research and news from Shoreview Sports Analytics, a custom-analytics firm focused on Canadian sports.
 url: "https://shoreview-analytics.github.io"
 baseurl: ""
 theme: minima
@@ -8,3 +8,5 @@ plugins:
   - jekyll-seo-tag
 header_pages:
   - about.md
+email: info@shoreview-analytics.ca
+linkedin_username: company/shoreview-sports-analytics

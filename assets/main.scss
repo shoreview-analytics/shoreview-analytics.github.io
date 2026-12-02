@@ -1,0 +1,23 @@
+---
+---
+$brand-color: #066aab;
+$base-font-family: "Roboto", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+@import "minima";
+
+$sv-dark: #111111;
+$sv-gold: #FFB74D;
+
+h1, h2, h3, .post-title, .post-link, .page-heading { font-family: "Ovo", Georgia, serif; }
+a { color: #066aab; } a:hover { color: #479bee; }
+.site-header { background: $sv-dark; border-top: 4px solid $sv-gold; border-bottom: none; min-height: 80px; }
+.site-title, .site-title:visited { display: inline-block; padding: 10px 0; line-height: 0; }
+.site-title img { height: 60px; width: auto; }
+.site-nav { line-height: 80px; }
+.site-nav .page-link { color: #ffffff; font-family: "Ovo", serif; letter-spacing: .05em; }
+.site-nav .page-link:hover { color: $sv-gold; text-decoration: none; }
+.site-nav .menu-icon svg path { fill: #ffffff; }
+@media screen and (max-width: 600px) { .site-nav { background-color: $sv-dark; line-height: 54px; top: 14px; } }
+.site-footer { background: #F0F5FA; border-top: 4px solid $sv-gold; }
+.page-heading, .post-list-heading { color: #334155; }
+.sv-tagline { font-family: "Ovo", serif; font-size: 1.4em; color: #334155; margin-bottom: 0; }
+.sv-sub { color: #475569; margin-top: 0; }
