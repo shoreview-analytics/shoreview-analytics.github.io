@@ -9,4 +9,4 @@ plugins:
 header_pages:
   - about.md
 email: info@shoreview-analytics.ca
-linkedin_username: company/shoreview-sports-analytics
+permalink: /:title/
