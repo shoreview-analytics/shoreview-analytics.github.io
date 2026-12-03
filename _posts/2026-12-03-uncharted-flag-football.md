@@ -5,7 +5,7 @@ date: 2026-12-03
 author: Shoreview Sports Analytics
 categories: research
 description: "What 2,810 international flag football games tell us about the road to LA 2028: Elo + margin ratings, a look back at the 2026 World Championships, and Olympic qualification and medal chances."
-image: /assets/images/uncharted-flag-football/la28_chances_men.png
+image: /assets/images/uncharted-flag-football/share-card.png
 ---
 
 <p class="sv-series"><em>Uncharted</em> is a new series about sports that haven’t had much analytics attention. I’ll walk through what data is available, dig into what it tells us and explore where the sport could go next. I am open to suggestions so feel free to send me a sport request!</p>
