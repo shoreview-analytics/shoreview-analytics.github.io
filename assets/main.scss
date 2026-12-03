@@ -21,3 +21,12 @@ a { color: #066aab; } a:hover { color: #479bee; }
 .page-heading, .post-list-heading { color: #334155; }
 .sv-tagline { font-family: "Ovo", serif; font-size: 1.4em; color: #334155; margin-bottom: 0; }
 .sv-sub { color: #475569; margin-top: 0; }
+
+/* Blog post figures and series note */
+.sv-figure { margin: 1.75em 0; text-align: center; }
+.sv-figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border: 1px solid #e5e7eb; border-radius: 6px; }
+.sv-figure figcaption { margin-top: .5em; font-size: .875em; font-style: italic; color: #64748b; }
+.sv-series { border-left: 4px solid $sv-gold; padding: .25em 0 .25em 1em; color: #475569; }
+.sv-figure a + a img { margin-top: .75em; }
+.sv-takeaways { background: #F0F5FA; border-radius: 6px; padding: 1em 1.25em .25em; margin: 1.5em 0; }
+.sv-takeaways ul { margin-bottom: .75em; }
